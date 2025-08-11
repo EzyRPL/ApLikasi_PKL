@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartPKL App</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: white;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .container {
+      width: 393px;
+      height: 852px;
+      margin: auto;
+      position: relative;
+      overflow: hidden;
+      background-color: white;
+    }
+
+    .logo {
+      position: absolute;
+      top: 304px;
+      left: 50%;
+      transform: translateX(-50%);
+      max-width: 105px;
+      height: auto;
+    }
+
+    .title {
+      position: absolute;
+      top: 433px;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+    }
+
+    .title span:first-child {
+      color: #338A94;
+      font-size: 48px;
+      font-weight: 500;
+      display: block;
+    }
+
+    .title span:last-child {
+      color: #338A94;
+      font-size: 48px;
+      font-weight: 700;
+    }
+  </style>
+  <script>
+    setTimeout(function() {
+      window.location.href = "login.html";
+    }, 1500); // pindah setelah 2 detik
+  </script>
+</head>
+<body>
+  <div class="container">
+    <img class="logo" src="logo.png" alt="Logo SmartPKL">
+    <div class="title">
+      <span>SmartPKL</span>
+      <span>App</span>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Login</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #E6E6E6;
+    }
+
+    .container {
+      width: 393px;
+      height: 852px;
+      margin: auto;
+      position: relative;
+      background: #E6E6E6;
+      overflow: hidden;
+    }
+
+    .header-bg {
+      position: absolute;
+      width: 423px;
+      height: 389px;
+      top: -65px;
+      left: -9px;
+      background: #338A94;
+      border-radius: 100px;
+    }
+
+    .form-bg {
+      position: absolute;
+      width: 414px;
+      height: 639px;
+      top: 241px;
+      left: 0;
+      background: white;
+      border-radius: 10px;
+    }
+
+    .school-name {
+      position: absolute;
+      top: 212px;
+      left: 72px;
+      width: 265px;
+      text-align: center;
+      color: white;
+      font-size: 24px;
+      font-weight: 500;
+    }
+
+    .logo {
+      position: absolute;
+      top: 68px;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 144px;
+    }
+
+    .input-box {
+      position: absolute;
+      width: 307px;
+      height: 50px;
+      left: 49px;
+      background: #D9D9D9;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      padding-left: 40px;
+    }
+
+    .input-box input {
+      width: 100%;
+      border: none;
+      background: transparent;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .input-icon {
+      position: absolute;
+      width: 25px;
+      height: 25px;
+      left: 74px;
+      background: black;
+    }
+
+    .login-btn {
+      position: absolute;
+      width: 307px;
+      height: 50px;
+      top: 573px;
+      left: 49px;
+      background: #338A94;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .login-text {
+      position: absolute;
+      top: 586px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: white;
+      font-size: 20px;
+      font-weight: 500;
+      pointer-events: none;
+    }
+
+    .register-text {
+      position: absolute;
+      top: 644px;
+      left: 74px;
+      font-size: 16px;
+      font-weight: 500;
+      color: black;
+    }
+
+    .register-link {
+      color: #557CFF;
+      font-weight: 700;
+      margin-left: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header-bg"></div>
+    <div class="form-bg"></div>
+    <div class="school-name">SMKN 2 SUBANG</div>
+    <img class="logo" src="https://placehold.co/105x144" alt="Logo Sekolah" />
+
+    <!-- Input Nama Lengkap -->
+    <div class="input-box" style="top: 347px;">
+      <input type="text" placeholder="Nama Lengkap" />
+    </div>
+    <div class="input-icon" style="top: 361px;"></div>
+
+    <!-- Input Email -->
+    <div class="input-box" style="top: 410px;">
+      <input type="email" placeholder="Email" />
+    </div>
+    <div class="input-icon" style="top: 423px;"></div>
+
+    <!-- Input Password -->
+    <div class="input-box" style="top: 474px;">
+      <input type="password" placeholder="Password" />
+    </div>
+    <div class="input-icon" style="top: 487px;"></div>
+
+    <!-- Tombol Login -->
+    <div class="login-btn" onclick="login()"></div>
+    <div class="login-text">Login</div>
+
+    <!-- Link Login -->
+    <div class="register-text">
+      Sudah punya akun?
+      <span class="register-link">Login Disini!</span>
+    </div>
+  </div>
+
+  <script>
+    function login() {
+      const nama = document.querySelector('input[placeholder="Nama Lengkap"]').value;
+      const email = document.querySelector('input[placeholder="Email"]').value;
+      const password = document.querySelector('input[placeholder="Password"]').value;
+
+      if (nama && email && password) {
+        alert("Login berhasil!");
+        window.location.href = "beranda.html"; // Ganti ke halaman beranda sesuai kebutuhan
+      } else {
+        alert("Mohon lengkapi semua kolom.");
+      }
+    }
+  </script>
+</body>
+</html>

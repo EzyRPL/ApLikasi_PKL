@@ -1,0 +1,292 @@
+<div class="akun-login">
+  <!-- Header Background -->
+  <div class="rectangle-1"></div>
+  
+  <!-- Login Card -->
+  <div class="rectangle-2">
+    <!-- Logo Area - Replace the placeholder with your actual logo -->
+    <img class="rectangle-1752810376395-2" src="logo.png" alt="SMKN 2 Subang Logo" />
+    
+    <!-- App Title -->
+    <div class="smartpkl"><span class="smartpkl_span">SmartPKL</span></div>
+    
+    <!-- School Name -->
+    <div class="smkn-2-subang"><span class="smkn2subang_span">SMKN 2 SUBANG</span></div>
+    
+    <!-- Username Input Field (changed from email) -->
+    <div class="rectangle-4">
+      <input type="text" id="username" class="input-field" placeholder=" " />
+      <label for="username" class="email"><span class="email_span">Username</span></label>
+    </div>
+    
+    <!-- Password Input Field -->
+    <div class="rectangle-3">
+      <input type="password" id="password" class="input-field" placeholder=" " />
+      <label for="password" class="password"><span class="password_span">Password</span></label>
+    </div>
+    
+    <!-- Login Button -->
+    <button class="rectangle-5" id="loginBtn">
+      <div class="login"><span class="login_span">Login</span></div>
+    </button>
+    
+    <!-- Registration Link -->
+    <div class="belum-punya-akun-daftar-disini">
+      <span class="belumpunyaakundaftardisini_span_01">Belum punya akun? </span>
+      <a href="register.html" id="registerLink" class="belumpunyaakundaftardisini_span_02">Daftar Disini!</a>
+    </div>
+  </div>
+</div>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  /* Main Container - Full Screen */
+  .akun-login {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    background: #E6E6E6;
+    overflow: hidden;
+  }
+
+  /* Header Background */
+  .rectangle-1 {
+    width: 100%;
+    height: 299px;
+    position: absolute;
+    background: #338A94;
+  }
+
+  /* Login Card */
+  .rectangle-2 {
+    width: calc(100% - 30px);
+    max-width: 364px;
+    height: 479px;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 182px;
+    position: absolute;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  /* Logo Styles - Replace with your logo */
+  .rectangle-1752810376395-2 {
+    width: 74px;
+    height: 101px;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -50px; /* Position above the card */
+    position: absolute;
+    border-radius: 8px;
+    object-fit: contain;
+  }
+
+  /* App Title */
+  .smartpkl_span {
+    color: #338A94;
+    font-size: 60px;
+    font-weight: 700;
+  }
+
+  .smartpkl {
+    width: 247px;
+    height: 42px;
+    left: 50%;
+    transform: translateX(-35%);
+    top: 50px;
+    position: absolute;
+    text-align: center;
+  }
+
+  /* School Name */
+  .smkn2subang_span {
+    color: #338A94;
+    font-size: 20px;
+    font-weight: 500;
+  }
+
+  .smkn-2-subang {
+    width: 265px;
+    height: 29px;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 110px;
+    position: absolute;
+    text-align: center;
+  }
+
+  /* Input Fields Container */
+  .rectangle-3, .rectangle-4 {
+    width: 307px;
+    height: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    background: #D9D9D9;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .rectangle-4 {
+    top: 160px;
+  }
+
+  .rectangle-3 {
+    top: 225px;
+  }
+
+  /* Input Fields */
+  .input-field {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+    padding: 15px 20px 0 20px;
+    font-size: 16px;
+    outline: none;
+  }
+
+  /* Input Labels */
+  .email, .password {
+    position: absolute;
+    left: 20px;
+    pointer-events: none;
+    transition: all 0.3s ease;
+  }
+
+  .email {
+    top: 15px;
+  }
+
+  .password {
+    top: 15px;
+  }
+
+  /* Label animation when input is focused or has value */
+  .input-field:focus + label,
+  .input-field:not(:placeholder-shown) + label {
+    transform: translateY(-10px);
+    font-size: 12px;
+  }
+
+  /* Login Button */
+  .rectangle-5 {
+    width: 307px;
+    height: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 300px;
+    position: absolute;
+    background: #338A94;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+
+  .rectangle-5:hover {
+    background: #2a727a;
+  }
+
+  .login_span {
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+  }
+
+  .login {
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    text-align: center;
+  }
+
+  /* Registration Link */
+  .belum-punya-akun-daftar-disini {
+    left: 50%;
+    transform: translateX(-50%);
+    top: 370px;
+    position: absolute;
+    text-align: center;
+  }
+
+  .belumpunyaakundaftardisini_span_01 {
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  .belumpunyaakundaftardisini_span_02 {
+    color: #557CFF;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .belumpunyaakundaftardisini_span_02:hover {
+    text-decoration: underline;
+  }
+  
+  .container {
+  position: relative; /* penting supaya absolute bekerja di dalamnya */
+  width: 100%;
+  height: 100vh;
+}
+
+.rectangle-1752810376395-2 {
+  position: absolute;
+  top: 20px;
+  left: 55px;  /* Ubah sesuai keinginan */
+  width: 100px;
+  height: auto;
+}
+
+</style>
+
+<script>
+  // Login Button Functionality
+  document.getElementById('loginBtn').addEventListener('click', function() {
+    const username = document.getElementById('username').value;
+    const password = document.getElementById('password').value;
+    
+    // Basic validation
+    if (!username || !password) {
+      alert('Silakan isi username dan password!');
+      return;
+    }
+    
+    // Check if password is "login123"
+    if (password === "login123") {
+      alert('Login berhasil!');
+      // Here you would typically redirect to dashboard
+      // window.location.href = 'dashboard.html';
+    } else {
+      alert('Password salah! Gunakan password "login123"');
+    }
+  });
+  
+  // Register Link Functionality - now links to halaman2.html
+  document.getElementById('registerLink').addEventListener('click', function(e) {
+    console.log('Redirecting to halaman2.html');
+    // The link will naturally navigate to halaman2.html
+  });
+  
+  // Input field interactions
+  document.querySelectorAll('.input-field').forEach(input => {
+    input.addEventListener('focus', function() {
+      this.parentNode.style.boxShadow = '0 0 0 2px #338A94';
+    });
+    
+    input.addEventListener('blur', function() {
+      this.parentNode.style.boxShadow = 'none';
+    });
+  });
+</script>
